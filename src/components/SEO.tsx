@@ -57,7 +57,7 @@ export default function SEO({
       <meta name="googlebot" content={noIndex ? 'noindex,nofollow' : 'index,follow'} />
       
       {/* Favicon */}
-      <link rel="icon" href="/favicon.ico" />
+      <link rel="icon" href="/cow.ico" />
       <link rel="apple-touch-icon" href="/cow-1.png" />
       
       {/* Theme Color */}

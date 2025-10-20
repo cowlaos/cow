@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Furbom - ງົວງົນ | Professional Portfolio & Development Services",
+  title: "Furbom - ງົວງົນ ",
   description: "Furbom.com - ງົວງົນ professional portfolio showcasing innovative projects, technical skills, and development expertise. Discover quality web development and digital solutions.",
   keywords: ["furbom", "furbom.com", "ງົວງົນ", "web development", "portfolio", "software engineer", "developer", "programming", "technology"],
   authors: [{ name: "Furbom" }],
@@ -57,6 +57,14 @@ export const metadata: Metadata = {
     images: ['/cow-1.png'],
     creator: '@furbom',
   },
+  //whatsApp
+  // whatsapp: {
+  //    card: 'summary_large_image',
+  //   title: "Furbom - ງົວງົນ | Professional Portfolio",
+  //   description: "Furbom.com - ງົວງົນ professional portfolio showcasing innovative projects and technical expertise.",
+  //   images: ['/cow-1.png'],
+  //   creator: '@furbom',
+  // },
   robots: {
     index: true,
     follow: true,
